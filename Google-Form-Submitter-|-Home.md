@@ -1,7 +1,3 @@
-Certainly! Below is an example of a GitHub wiki page for a project:
-
----
-
 # Google Form Auto Submitter
 
 ## Introduction
