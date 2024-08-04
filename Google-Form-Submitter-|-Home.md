@@ -1,5 +1,3 @@
-# Google Form Auto Submitter
-
 ## Introduction
 
 The Google Form Auto Submitter is a Python script designed to automate the process of submitting a Google Form multiple times. This wiki provides detailed documentation on how to install, configure, and use the script effectively.
